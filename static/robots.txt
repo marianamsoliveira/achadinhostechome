@@ -1,0 +1,5 @@
+# Achadinhos TecHome — Robots
+User-agent: *
+Disallow:
+
+Sitemap: https://achadinhostechome.com/sitemap.xml
